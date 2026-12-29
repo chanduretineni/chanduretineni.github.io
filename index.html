@@ -1,327 +1,409 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chandu Retineni - Full-Stack Developer</title>
+    <title>Chandu Retineni — Backend &amp; AI Software Engineer</title>
+    <meta
+      name="description"
+      content="Chandu Retineni — Backend &amp; AI Software Engineer. 4+ years at IBM building async Python/FastAPI microservices, distributed backends and production LLM agents."
+    />
+    <meta name="author" content="Chandu Retineni" />
+    <meta name="theme-color" content="#0b1220" />
 
-    <!-- External Stylesheet -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Chandu Retineni" />
+    <meta property="og:url" content="https://chanduretineni.github.io/" />
+    <meta
+      property="og:title"
+      content="Chandu Retineni — Backend &amp; AI Software Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Chandu Retineni — Backend &amp; AI Software Engineer. 4+ years at IBM building async Python/FastAPI microservices, distributed backends and production LLM agents."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Chandu Retineni — Backend &amp; AI Software Engineer"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
-
-    <!-- Google Fonts -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Font Awesome Icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
   </head>
   <body>
-    <!-- Header -->
     <header class="header">
-      <div class="container">
-        <div class="nav-brand">
-          <h2>Chandu Retineni</h2>
-        </div>
-        <nav class="nav">
+      <div class="container header-inner">
+        <a href="#top" class="brand">Chandu Retineni</a>
+        <nav class="nav" aria-label="Primary">
           <ul class="nav-menu" id="nav-menu">
             <li><a href="#about" class="nav-link">About</a></li>
             <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li>
-              <a href="#professional-projects" class="nav-link">Professional</a>
-            </li>
-            <li><a href="#personal-projects" class="nav-link">Personal</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
             <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
           </ul>
           <button
             id="theme-toggle"
-            class="theme-toggle"
-            aria-label="Toggle theme"
+            class="icon-btn"
+            type="button"
+            aria-label="Toggle dark mode"
           >
-            <i class="fas fa-moon"></i>
+            <span aria-hidden="true">&#9680;</span>
           </button>
-          <div class="nav-toggle" id="nav-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
+          <button
+            id="nav-toggle"
+            class="icon-btn nav-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span aria-hidden="true">&#9776;</span>
+          </button>
         </nav>
       </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-      <div class="container">
-        <div class="hero-content">
-          <h1 class="hero-title">Chandu Retineni</h1>
-          <p class="hero-subtitle">Full-Stack Developer</p>
-          <p class="hero-description">
-            Passionate about transforming complex business challenges into
-            elegant, scalable digital solutions. I specialize in building robust
-            backend systems and intuitive user experiences that drive real
-            impact.
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <p class="eyebrow">AI &amp; Backend Software Engineer, 4+ years</p>
+          <h1>Chandu Retineni</h1>
+          <p class="lead">
+            I build async Python/FastAPI microservices, distributed backends and
+            production LLM agents, with deterministic backend guardrails
+            around every agent.
           </p>
+          <p class="location">Bengaluru / Hyderabad, India</p>
           <div class="hero-cta">
-            <a href="mailto:chanduretineni@gmail.com" class="btn btn--primary">
-              <i class="fas fa-envelope"></i> Contact Me
-            </a>
-            <a href="#about" class="btn btn--outline">
-              <i class="fas fa-user"></i> Learn More
-            </a>
+            <a
+              class="btn btn--primary"
+              href="https://github.com/chanduretineni"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/chandu-retineni-64864819a/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+            <a class="btn" href="mailto:chanduretineni@gmail.com">Email</a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-      <div class="container">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-content">
-          <div class="about-story">
-            <p>
-              My journey into software development began during my electronics
-              engineering studies, where I discovered the power of code to solve
-              real-world problems. What started as curiosity evolved into a deep
-              passion for creating systems that make a difference.
-            </p>
-            <p>
-              From automating manual processes to building platforms that serve
-              thousands of users, I thrive on turning ideas into reality through
-              clean, efficient code. Currently contributing to IBM's learning
-              ecosystem while continuously expanding my skillset through
-              personal projects.
-            </p>
-            <p>
-              I believe in learning by building - each project teaches me
-              something new about software architecture, user experience, or
-              emerging technologies. My goal is to create solutions that not
-              only work well but truly improve people's daily experiences.
-            </p>
-          </div>
-          <div class="education-section">
-            <h3>Education</h3>
-            <div class="education-item">
-              <h4>Bachelor of Technology - ECE</h4>
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About</h2>
+          <div class="about-grid">
+            <div class="prose">
               <p>
-                <strong>BV Raju Institute of Technology</strong> | Hyderabad,
-                India | 2019 – 2022
+                I am an AI &amp; Backend Software Engineer with 4+ years at
+                IBM, where I design and run the backend services behind
+                enterprise LLM agents.
+              </p>
+              <p>
+                My focus is making agents dependable in production: RBAC,
+                validation, approvals and data scoping are enforced in
+                deterministic backend code behind thin tools, never in
+                prompts. I track reliability with weekly P50/P95/P99 latency,
+                failure-rate and cost reviews.
+              </p>
+              <p>
+                Outside work I design production-grade AI infrastructure:
+                hybrid retrieval, model routing and resilient gateways.
               </p>
             </div>
-            <div class="education-item">
-              <h4>Diploma - ECE</h4>
+            <ul class="stats" aria-label="Highlights">
+              <li><strong>27k</strong><span>managers served</span></li>
+              <li><strong>90%</strong><span>fewer errors</span></li>
+              <li><strong>6</strong><span>live enterprise agents</span></li>
+              <li><strong>98.9%</strong><span>tool-call reliability</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section section--alt">
+        <div class="container">
+          <h2>Experience</h2>
+
+          <article class="job reveal">
+            <header class="job-head">
+              <div>
+                <h3>Software Developer</h3>
+                <p class="job-company">IBM</p>
+              </div>
+              <p class="job-meta">Bengaluru, India<br />Aug 2022 – Present</p>
+            </header>
+            <ul class="bullets">
+              <li>
+                Led design and delivery of a ReAct talent-review agent on
+                watsonx Orchestrate (27 flows, 10 tools) and a FastAPI backend
+                serving <strong>27k managers</strong>, cutting errors by
+                <strong>90%</strong>; enforced RBAC, validation and approvals in
+                deterministic backend services behind thin tools.
+              </li>
+              <li>
+                Owned production observability across
+                <strong>6 live enterprise LLM agents</strong> (1.3k+ weekly
+                queries, <strong>98.9% tool-call reliability</strong>); led
+                weekly P50/P95/P99 latency, failure-rate and LLM cost reviews
+                that drove flow, tool and backend optimizations.
+              </li>
+              <li>
+                Architected an async FastAPI platform with
+                <strong>50+ RBAC-protected tools</strong>, BFS manager-chain
+                delegation with duplicate-action prevention, a multi-pod
+                scheduler (APScheduler, MongoDB lease locks, heartbeats,
+                stale-lock recovery) and chunked storage that bypasses BSON's
+                16 MB limit.
+              </li>
+              <li>
+                Standardized DB-driven endpoint RBAC, audit logging and
+                backward-compatible schema evolution across
+                <strong>6 production microservices</strong>; built
+                request-scoped ContextVar data-residency filtering
+                (SQL/MongoDB, pytest-verified), JWT-signed downloads, and
+                resilient Workday (REST/SOAP), SAP SuccessFactors (OData/OAuth)
+                and Box integrations.
+              </li>
+              <li>
+                Parallelized bulk enrichment (aiohttp, asyncio.gather, tenacity
+                backoff); created a <strong>30-worker</strong> crawler and
+                idempotent ingestion pipeline that cut manual effort by
+                <strong>60%</strong>, a Db2/PostgreSQL dual-DB layer, and LLM
+                PDF extraction (Mistral Small, Granite 3.3).
+              </li>
+            </ul>
+          </article>
+
+          <article class="job reveal">
+            <header class="job-head">
+              <div>
+                <h3>Data Engineer Intern</h3>
+                <p class="job-company">Tiger Analytics</p>
+              </div>
+              <p class="job-meta">Chennai, India<br />Feb 2022 – Jul 2022</p>
+            </header>
+            <ul class="bullets">
+              <li>Developed Python/SQL ETL pipelines for batch workloads.</li>
+              <li>
+                Benchmarked Apache Spark vs. Pandas on batch workloads to guide
+                engine selection.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Featured Projects</h2>
+          <p class="section-intro">
+            Two flagship systems focused on production AI infrastructure.
+          </p>
+          <div class="cards">
+            <article class="card reveal">
+              <p class="status">In active development — public release coming soon</p>
+              <h3>Multi-Tenant Agentic RAG &amp; Document Intelligence Platform</h3>
               <p>
-                <strong
-                  >VNR Vignana Jyothi Institute of Engineering and
-                  Technology</strong
-                >
-                | Hyderabad, India | 2016 – 2019
+                A stateful FastAPI + LangGraph agent over tenant-scoped
+                documents, with every security decision made in backend code.
               </p>
+              <ul class="bullets bullets--tight">
+                <li>
+                  LangGraph agent with Postgres checkpointing
+                  (AsyncPostgresSaver) and human-in-the-loop
+                  <code>interrupt()</code> approvals before idempotent writes.
+                </li>
+                <li>
+                  Single-query hybrid search: pgvector HNSW and PostgreSQL
+                  full-text search fused with RRF, then cross-encoder reranking.
+                </li>
+                <li>
+                  Tenant and role ACLs applied at SQL level from a
+                  request-scoped ContextVar; prompts carry no permission logic.
+                </li>
+                <li>
+                  Redis Lua rate limiting and version-keyed cache invalidation.
+                </li>
+                <li>
+                  Celery + S3 ingestion with idempotent jobs, retries and a
+                  dead-letter queue; automated evals with Langfuse tracing.
+                </li>
+              </ul>
+              <ul class="tags" aria-label="Stack">
+                <li>FastAPI</li>
+                <li>LangGraph</li>
+                <li>PostgreSQL</li>
+                <li>pgvector</li>
+                <li>Redis</li>
+                <li>Celery</li>
+                <li>AWS</li>
+                <li>Langfuse</li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <p class="status">In active development — public release coming soon</p>
+              <h3>Production LLM Gateway &amp; Model Router</h3>
+              <p>
+                An OpenAI-compatible async FastAPI proxy that adds resilience,
+                routing, cost control and observability in front of LLM
+                providers.
+              </p>
+              <ul class="bullets bullets--tight">
+                <li>
+                  Redis-backed circuit breakers with failover before the first
+                  response byte, so clients never see a failed hop.
+                </li>
+                <li>
+                  Complexity-based model routing and tenant-isolated semantic
+                  caching.
+                </li>
+                <li>
+                  Atomic Redis Lua USD budget reservation and PII /
+                  prompt-injection guardrails.
+                </li>
+                <li>
+                  Non-blocking telemetry through a bounded queue to Kafka
+                  (Redpanda), consumed idempotently with a DLQ into PostgreSQL,
+                  Prometheus and Grafana.
+                </li>
+              </ul>
+              <ul class="tags" aria-label="Stack">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>Redis</li>
+                <li>Kafka (Redpanda)</li>
+                <li>PostgreSQL</li>
+                <li>Prometheus</li>
+                <li>Grafana</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--alt">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-group reveal">
+              <h3>AI &amp; LLM Systems</h3>
+              <ul class="tags">
+                <li>LLM Agents (ReAct, Tool Calling)</li>
+                <li>LangGraph</li>
+                <li>RAG (Hybrid Search, Reranking)</li>
+                <li>Model Routing</li>
+                <li>Semantic Caching</li>
+                <li>Guardrails</li>
+                <li>Automated Evals</li>
+                <li>Structured Outputs</li>
+                <li>watsonx Orchestrate</li>
+                <li>Langfuse</li>
+                <li>OpenTelemetry</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Backend &amp; Distributed</h3>
+              <ul class="tags">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>asyncio</li>
+                <li>aiohttp</li>
+                <li>Pydantic</li>
+                <li>Microservices</li>
+                <li>REST / OpenAPI</li>
+                <li>SSE Streaming</li>
+                <li>Redis (Caching, Lua Rate Limiting)</li>
+                <li>Celery</li>
+                <li>Circuit Breakers</li>
+                <li>Distributed Locking</li>
+                <li>Idempotency</li>
+                <li>RBAC</li>
+                <li>OAuth 2.0 / JWT</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Data &amp; Messaging</h3>
+              <ul class="tags">
+                <li>PostgreSQL (pgvector, FTS, Indexing, Query Optimization)</li>
+                <li>MongoDB (Motor)</li>
+                <li>IBM Db2</li>
+                <li>SQLAlchemy</li>
+                <li>Alembic</li>
+                <li>Apache Kafka</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Cloud, Infra &amp; Testing</h3>
+              <ul class="tags">
+                <li>AWS (EC2, RDS, S3)</li>
+                <li>Docker</li>
+                <li>Kubernetes / OpenShift</li>
+                <li>GitHub Actions CI/CD</li>
+                <li>Prometheus</li>
+                <li>Grafana</li>
+                <li>Structured Logging</li>
+                <li>pytest</li>
+                <li>Locust</li>
+              </ul>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Experience Section -->
-    <section class="experience" id="experience">
-      <div class="container">
-        <h2 class="section-title">Professional Experience</h2>
-        <div class="timeline" id="experience-timeline">
-          <!-- Experience items will be injected by JavaScript -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Professional Projects Section -->
-    <section class="professional-projects" id="professional-projects">
-      <div class="container">
-        <h2 class="section-title">Professional Projects</h2>
-        <p class="section-description">
-          Enterprise solutions developed at IBM, focusing on scalable systems
-          and automation.
-        </p>
-        <div class="projects-grid" id="professional-projects-grid">
-          <!-- Professional project cards will be injected by JavaScript -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Personal Projects Section -->
-    <section class="personal-projects" id="personal-projects">
-      <div class="container">
-        <h2 class="section-title">Personal Projects</h2>
-        <p class="section-description">
-          Side projects where I experiment with new technologies and explore
-          creative solutions.
-        </p>
-        <div class="projects-grid" id="personal-projects-grid">
-          <!-- Personal project cards will be injected by JavaScript -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-      <div class="container">
-        <h2 class="section-title">Skills & Technologies</h2>
-        <p class="section-description">
-          A collection of the primary languages, frameworks, and tools I work
-          with.
-        </p>
-        <div class="skill-cloud-container" id="skill-cloud-container">
-          <!-- Skills will be injected by JavaScript -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-      <div class="container">
-        <h2 class="section-title">Get In Touch</h2>
-        <p class="section-description">
-          I'm always open to discussing new opportunities, exciting projects, or
-          just having a chat about technology. Feel free to reach out!
-        </p>
-        <div class="contact-content">
-          <div class="contact-form-container">
-            <form class="contact-form" id="contact-form" novalidate>
-              <div class="form-group">
-                <label for="name" class="form-label">Name</label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  class="form-control"
-                  required
-                />
+      <section id="education" class="section">
+        <div class="container">
+          <h2>Education</h2>
+          <article class="job reveal">
+            <header class="job-head">
+              <div>
+                <h3>B.Tech in Electronics and Communication Engineering</h3>
+                <p class="job-company">BV Raju Institute of Technology, Hyderabad</p>
               </div>
-              <div class="form-group">
-                <label for="email" class="form-label">Email</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  class="form-control"
-                  required
-                />
-              </div>
-              <div class="form-group">
-                <label for="message" class="form-label">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  class="form-control"
-                  required
-                ></textarea>
-              </div>
-              <button type="submit" class="btn btn--primary btn--full-width">
-                <i class="fas fa-paper-plane"></i> Send Message
-              </button>
-            </form>
-          </div>
-          <div class="contact-info">
-            <h3>Connect with me</h3>
-            <div class="contact-links">
-              <a href="mailto:chanduretineni@gmail.com" class="contact-item">
-                <i class="fas fa-envelope"></i>
-                <span>chanduretineni@gmail.com</span>
-              </a>
-              <a href="tel:+916281613703" class="contact-item">
-                <i class="fas fa-phone"></i>
-                <span>+91-6281613703</span>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/chandu-retineni-64864819a/"
-                target="_blank"
-                class="contact-item"
-              >
-                <i class="fab fa-linkedin"></i>
-                <span>LinkedIn</span>
-              </a>
-              <a
-                href="https://github.com/chanduretineni"
-                target="_blank"
-                class="contact-item"
-              >
-                <i class="fab fa-github"></i>
-                <span>GitHub</span>
-              </a>
-              <a
-                href="https://leetcode.com/u/retinanisaichandu/"
-                target="_blank"
-                class="contact-item"
-              >
-                <i class="fas fa-code"></i>
-                <span>LeetCode</span>
-              </a>
-            </div>
-          </div>
+              <p class="job-meta">2019 – 2022</p>
+            </header>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <p>&copy; 2024 Chandu Retineni. All rights reserved.</p>
-          <div class="social-links">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Chandu Retineni</p>
+        <ul class="footer-links">
+          <li><a href="mailto:chanduretineni@gmail.com">Email</a></li>
+          <li>
             <a
               href="https://www.linkedin.com/in/chandu-retineni-64864819a/"
               target="_blank"
-              class="social-link"
-              aria-label="LinkedIn"
-              ><i class="fab fa-linkedin"></i
-            ></a>
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+          </li>
+          <li>
             <a
               href="https://github.com/chanduretineni"
               target="_blank"
-              class="social-link"
-              aria-label="GitHub"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a
-              href="https://leetcode.com/u/retinanisaichandu/"
-              target="_blank"
-              class="social-link"
-              aria-label="LeetCode"
-              ><i class="fas fa-code"></i
-            ></a>
-            <a
-              href="mailto:chanduretineni@gmail.com"
-              class="social-link"
-              aria-label="Email"
-              ><i class="fas fa-envelope"></i
-            ></a>
-          </div>
-        </div>
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+          </li>
+        </ul>
       </div>
     </footer>
 
-    <!-- Modal for Confidential Projects -->
-    <div class="modal-overlay" id="confidential-modal">
-      <div class="modal-content">
-        <h3>
-          <i class="fas fa-lock" style="margin-right: 8px"></i>Project
-          Confidentiality
-        </h3>
-        <p>
-          This is an enterprise project developed at IBM. Due to intellectual
-          property policies and confidentiality agreements, the source code and
-          live demos cannot be shared publicly.
-        </p>
-        <button class="btn btn--primary modal-close-btn">Understood</button>
-      </div>
-    </div>
-
-    <!-- External JavaScript -->
     <script src="app.js"></script>
   </body>
 </html>
